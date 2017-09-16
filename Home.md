@@ -1,5 +1,5 @@
 # Init
-sudo apt install -y git vim zsh tmux tree
+sudo apt install -y git vim curl tree zsh tmux
 
 # Install
 http://sdkman.io/
