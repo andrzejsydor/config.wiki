@@ -1,5 +1,5 @@
 # Init
-sudo apt-get install git zsh tmux
+sudo apt-get install git zsh tmux tree
 
 # Install
 http://sdkman.io/
