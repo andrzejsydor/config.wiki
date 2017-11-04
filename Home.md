@@ -6,6 +6,7 @@ sudo apt install -y git vim curl tree zsh tmux
 http://sdkman.io/
 
 `sdk list java`
+
 `sdk install java 8u151-oracle`
 
 ## Others
