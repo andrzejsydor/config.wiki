@@ -9,6 +9,14 @@ http://sdkman.io/
 
 `sdk install java 8u151-oracle`
 
+`sdk install maven`
+
+`sdk install gradle`
+
+`sdk install scala`
+
+`sdk install groovy`
+
 ## Others
 
 https://github.com/robbyrussell/oh-my-zsh
