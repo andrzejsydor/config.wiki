@@ -1,5 +1,5 @@
 # Init
-sudo apt install -y git vim curl tree zsh tmux
+sudo apt install -y git vim curl tree zsh tmux xclip
 
 # Install
 ## SDKMAN
