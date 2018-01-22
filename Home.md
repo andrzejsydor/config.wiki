@@ -1,5 +1,12 @@
 # Init
-sudo apt install -y git vim curl tree mc zsh tmux xclip xsel
+sudo apt install -y git vim curl tree mc zsh tmux xclip xsel guake terminator clip it
+
+### Terminator
+
+### Guake
+F12
+F11
+Properties - Scrolling -> Scrollback lines: 10000
 
 # Install
 ## SDKMAN
