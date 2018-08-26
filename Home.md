@@ -1,5 +1,5 @@
 # Init
-sudo apt install -y git vim curl tree mc zsh tmux xclip xsel guake terminator clip it
+sudo apt install -y git vim curl tree mc zsh tmux xclip xsel guake terminator clipit
 
 ### Terminator
 F11
